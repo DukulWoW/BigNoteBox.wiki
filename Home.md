@@ -10,7 +10,7 @@ BigNoteBox is an in-game notepad system for World of Warcraft designed to keep a
 
 - 📥 [Installation](Installation)
 - ⚙️ [Getting Started](Getting-Started)
-- 📝 [Notes & Organisation](Notes-and-Organisation)
+- 📝 [Notes & Organization](Notes-and-Organisation)
 - 🏷️ [Tags & Trash](Tags-and-Trash)
 - 📌 [Sticky Notes](Sticky-Notes)
 - ⏰ [Alarms](Alarms)
