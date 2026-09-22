@@ -25,6 +25,9 @@ BigNoteBox is an in-game notepad system for World of Warcraft designed to keep a
 - 📜 [History](History)
 - 🧭 [Minimap & Keybinds](Minimap-and-Keybinds)
 - ⚠️ [Danger Zone](Danger-Zone)
+- ❓ [FAQ](FAQ)
+- 🐞 [Bugs & Feature Requests](Bugs-and-Feature-Requests)
+- 🌐 [Translating](Translating)
 
 ---
 
@@ -82,6 +85,15 @@ Share notes with other players:
 - Compressed share codes
 - Selectable data tiers
 - Safe non-destructive import
+
+---
+
+## 💬 Help & Feedback
+
+- ❓ Stuck? Check the [FAQ](FAQ) first
+- 🐞 Found a bug or have an idea? See [Bugs & Feature Requests](Bugs-and-Feature-Requests)
+- 💬 Questions and ideas: [Discussions](https://github.com/DukulWoW/BigNoteBox/discussions)
+- 🌐 Want BigNoteBox in your language? See [Translating](Translating)
 
 ---
 
