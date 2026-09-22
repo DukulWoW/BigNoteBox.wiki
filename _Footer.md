@@ -1,1 +1,1 @@
-[Created by Dukul](https://dukul.net) • License: MIT
+[Created by Dukul](https://dukul.net) • [MIT License](https://github.com/DukulWoW/BigNoteBox?tab=MIT-1-ov-file)
