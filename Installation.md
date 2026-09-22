@@ -8,6 +8,7 @@ This page explains how to install BigNoteBox correctly and keep it updated.
 
 Download BigNoteBox only from the official pages:
 
+- ⬇️ https://github.com/DukulWoW/BigNoteBox/releases
 - ⬇️ https://addons.wago.io/addons/bignotebox
 - ⬇️ https://www.curseforge.com/wow/addons/bignotebox
 - ⬇️ https://www.wowinterface.com/downloads/info27121-BigNoteBox.html
