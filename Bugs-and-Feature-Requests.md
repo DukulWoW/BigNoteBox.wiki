@@ -24,7 +24,7 @@ The form asks for:
 - **Steps to reproduce**, if you can
 - The **full Lua error**, if there was one
 
-💡 Install **BugSack** and **BugGrabber**. They catch Lua errors and let you copy the full text, which is the most useful thing a bug report can have.
+💡 Install **[BugSack](https://www.curseforge.com/wow/addons/bugsack)** and **[BugGrabber](https://www.curseforge.com/wow/addons/bug-grabber)**. They catch Lua errors and let you copy the full text, which is the most useful thing a bug report can have.
 
 ---
 
